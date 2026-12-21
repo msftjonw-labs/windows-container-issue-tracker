@@ -1,0 +1,783 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4812 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (Windows Container Hypothesis Validation - Evidence Triage) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (Generated: 2026-12-21 23:30:07 UTC) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (Total analyzed issues: 384 \(all exported qualifying scored issues; no research cap\)) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (Observation week: 2026-W52 | first successful observation is frozen.) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (Hypothesis 1: Windows container runtime/host compatibility barriers on Docker; Decision: testing | area: runtime/compatibility | trial week: 1/4 |) Tj ET
+BT /F1 9 Tf 50 470 Td (started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0 | fresh this week: 0) Tj ET
+39 453 m 39 457 43 457 43 453 c 43 449 39 449 39 453 c f
+BT /F1 9 Tf 50 454 Td (Hypothesis 2: Windows container build/tooling failures on Docker; Decision: testing | area: tooling/build | trial week: 1/4 | started: 2026-W52 |) Tj ET
+BT /F1 9 Tf 50 442 Td (trial supporting repositories: 0 | trial contradicting repositories: 0 | fresh this week: 0) Tj ET
+39 425 m 39 429 43 429 43 425 c 43 421 39 421 39 425 c f
+BT /F1 9 Tf 50 426 Td (Hypothesis 3: Windows container Nano Server API/testing limitations on Windows Server 2022/LTSC 2022; Decision: testing | area: images/Nano | trial) Tj ET
+BT /F1 9 Tf 50 414 Td (week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0 | fresh this week: 0) Tj ET
+39 397 m 39 401 43 401 43 397 c 43 393 39 393 39 397 c f
+BT /F1 9 Tf 50 398 Td (Hypothesis 4: Windows container authentication barriers on Docker; Decision: testing | area: identity | trial week: 1/4 | started: 2026-W52 | trial) Tj ET
+BT /F1 9 Tf 50 386 Td (supporting repositories: 0 | trial contradicting repositories: 0 | fresh this week: 0) Tj ET
+39 369 m 39 373 43 373 43 369 c 43 365 39 365 39 369 c f
+BT /F1 9 Tf 50 370 Td (Hypothesis 5: Windows container network connectivity barriers on Kubernetes; Decision: testing | area: networking | trial week: 1/4 | started:) Tj ET
+BT /F1 9 Tf 50 358 Td (2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0 | fresh this week: 0) Tj ET
+BT /F1 11 Tf 36 342 Td (Hypothesis 1 Supporting evidence) Tj ET
+0.88 g 36 315 770 18 re f
+0 g
+0.45 G 0.6 w 36 315 770 18 re S
+36 315 105 18 re S
+BT /F1 8 Tf 42 320 Td (Repository) Tj ET
+141 315 100 18 re S
+BT /F1 8 Tf 147 320 Td (Source / updated) Tj ET
+241 315 275 18 re S
+BT /F1 8 Tf 247 320 Td (Title and supporting context) Tj ET
+516 315 190 18 re S
+BT /F1 8 Tf 522 320 Td (URL) Tj ET
+706 315 100 18 re S
+BT /F1 8 Tf 712 320 Td (Signal keys) Tj ET
+0 g
+0.45 G 0.6 w 36 197 770 118 re S
+36 197 105 118 re S
+BT /F1 8 Tf 42 302 Td (docker/for-win) Tj ET
+141 197 100 118 re S
+BT /F1 8 Tf 147 302 Td (issue |) Tj ET
+BT /F1 8 Tf 147 292 Td (2026-12-04T14:33:00Z) Tj ET
+241 197 275 118 re S
+BT /F1 8 Tf 247 302 Td (Unable to run Docker for Windows using TLS with Linux) Tj ET
+BT /F1 8 Tf 247 292 Td (Containers Supporting context: At the "apply & restart") Tj ET
+BT /F1 8 Tf 247 282 Td (step mentioned above, Docker Desktop fails to restart. The) Tj ET
+BT /F1 8 Tf 247 272 Td (following message is displayed in the error window: ```) Tj ET
+BT /F1 8 Tf 247 262 Td (Docker.Core.DockerException: Failed to start at) Tj ET
+BT /F1 8 Tf 247 252 Td (Docker.LinuxkitDaemonStartup.<StartAsync>d__5.MoveNext\(\) in) Tj ET
+BT /F1 8 Tf 247 242 Td (C:\\workspaces\\stable-) Tj ET
+BT /F1 8 Tf 247 232 Td (2.3.x\\src\\github.com\\docker\\pinata\\win\\src\\Docker.Desktop\\L) Tj ET
+BT /F1 8 Tf 247 222 Td (inuxkitDaemonStartup.cs:line 59 --- End of stack trace from) Tj ET
+BT /F1 8 Tf 247 212 Td (previous location where exception was thrown --- at System.) Tj ET
+BT /F1 8 Tf 247 202 Td (Runtime.ExceptionServices.ExceptionDispatchInfo.Th...) Tj ET
+516 197 190 118 re S
+BT /F1 8 Tf 522 302 Td (https://github.com/docker/for-) Tj ET
+BT /F1 8 Tf 522 292 Td (win/issues/7939) Tj ET
+706 197 100 118 re S
+BT /F1 8 Tf 712 302 Td (runtime:compatibilit) Tj ET
+BT /F1 8 Tf 712 292 Td (y, runtime:compatibi) Tj ET
+BT /F1 8 Tf 712 282 Td (lity@docker) Tj ET
+BT /F1 11 Tf 36 170 Td (Hypothesis 2 Supporting evidence) Tj ET
+0.88 g 36 143 770 18 re f
+0 g
+0.45 G 0.6 w 36 143 770 18 re S
+36 143 105 18 re S
+BT /F1 8 Tf 42 148 Td (Repository) Tj ET
+141 143 100 18 re S
+BT /F1 8 Tf 147 148 Td (Source / updated) Tj ET
+241 143 275 18 re S
+BT /F1 8 Tf 247 148 Td (Title and supporting context) Tj ET
+516 143 190 18 re S
+BT /F1 8 Tf 522 148 Td (URL) Tj ET
+706 143 100 18 re S
+BT /F1 8 Tf 712 148 Td (Signal keys) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5751 >>
+stream
+0 G
+0.88 g 36 541 770 18 re f
+0 g
+0.45 G 0.6 w 36 541 770 18 re S
+36 541 105 18 re S
+BT /F1 8 Tf 42 546 Td (Repository) Tj ET
+141 541 100 18 re S
+BT /F1 8 Tf 147 546 Td (Source / updated) Tj ET
+241 541 275 18 re S
+BT /F1 8 Tf 247 546 Td (Title and supporting context) Tj ET
+516 541 190 18 re S
+BT /F1 8 Tf 522 546 Td (URL) Tj ET
+706 541 100 18 re S
+BT /F1 8 Tf 712 546 Td (Signal keys) Tj ET
+0 g
+0.45 G 0.6 w 36 433 770 108 re S
+36 433 105 108 re S
+BT /F1 8 Tf 42 528 Td (moby/moby) Tj ET
+141 433 100 108 re S
+BT /F1 8 Tf 147 528 Td (issue |) Tj ET
+BT /F1 8 Tf 147 518 Td (2026-04-02T20:09:20Z) Tj ET
+241 433 275 108 re S
+BT /F1 8 Tf 247 528 Td (Windows: Process running within Docker Container throws OOM) Tj ET
+BT /F1 8 Tf 247 518 Td (error but container doesn't report the error Supporting) Tj ET
+BT /F1 8 Tf 247 508 Td (context: CMD ["python3", "-c", "foo=' '*1024*1024*512;) Tj ET
+BT /F1 8 Tf 247 498 Td (import time; time.sleep\(10\)"] ``` 2. Built the image and) Tj ET
+BT /F1 8 Tf 247 488 Td (initiated a container from the image with a limit of 512mb) Tj ET
+BT /F1 8 Tf 247 478 Td (for the container. I used `docker build -t <yourtaghere>`) Tj ET
+BT /F1 8 Tf 247 468 Td (and `docker run -m 512 <tag here>` 4. The container would) Tj ET
+BT /F1 8 Tf 247 458 Td (exit almost immediately, emitting exit code 137 which) Tj ET
+BT /F1 8 Tf 247 448 Td (represents an OOM error and the process alongside reported) Tj ET
+BT /F1 8 Tf 247 438 Td (an OutOfMemoryException.) Tj ET
+516 433 190 108 re S
+BT /F1 8 Tf 522 528 Td (https://github.com/moby/moby/issues/4761) Tj ET
+BT /F1 8 Tf 522 518 Td (8) Tj ET
+706 433 100 108 re S
+BT /F1 8 Tf 712 528 Td (tooling:build,) Tj ET
+BT /F1 8 Tf 712 518 Td (tooling:build@docker) Tj ET
+BT /F1 11 Tf 36 406 Td (Hypothesis 3 Supporting evidence) Tj ET
+0.88 g 36 379 770 18 re f
+0 g
+0.45 G 0.6 w 36 379 770 18 re S
+36 379 105 18 re S
+BT /F1 8 Tf 42 384 Td (Repository) Tj ET
+141 379 100 18 re S
+BT /F1 8 Tf 147 384 Td (Source / updated) Tj ET
+241 379 275 18 re S
+BT /F1 8 Tf 247 384 Td (Title and supporting context) Tj ET
+516 379 190 18 re S
+BT /F1 8 Tf 522 384 Td (URL) Tj ET
+706 379 100 18 re S
+BT /F1 8 Tf 712 384 Td (Signal keys) Tj ET
+0 g
+0.45 G 0.6 w 36 351 770 28 re S
+36 351 105 28 re S
+BT /F1 8 Tf 42 366 Td (No current supporting) Tj ET
+BT /F1 8 Tf 42 356 Td (sources selected) Tj ET
+141 351 100 28 re S
+BT /F1 8 Tf 147 366 Td () Tj ET
+241 351 275 28 re S
+BT /F1 8 Tf 247 366 Td () Tj ET
+516 351 190 28 re S
+BT /F1 8 Tf 522 366 Td () Tj ET
+706 351 100 28 re S
+BT /F1 8 Tf 712 366 Td () Tj ET
+BT /F1 11 Tf 36 324 Td (Hypothesis 4 Supporting evidence) Tj ET
+0.88 g 36 297 770 18 re f
+0 g
+0.45 G 0.6 w 36 297 770 18 re S
+36 297 105 18 re S
+BT /F1 8 Tf 42 302 Td (Repository) Tj ET
+141 297 100 18 re S
+BT /F1 8 Tf 147 302 Td (Source / updated) Tj ET
+241 297 275 18 re S
+BT /F1 8 Tf 247 302 Td (Title and supporting context) Tj ET
+516 297 190 18 re S
+BT /F1 8 Tf 522 302 Td (URL) Tj ET
+706 297 100 18 re S
+BT /F1 8 Tf 712 302 Td (Signal keys) Tj ET
+0 g
+0.45 G 0.6 w 36 269 770 28 re S
+36 269 105 28 re S
+BT /F1 8 Tf 42 284 Td (No current supporting) Tj ET
+BT /F1 8 Tf 42 274 Td (sources selected) Tj ET
+141 269 100 28 re S
+BT /F1 8 Tf 147 284 Td () Tj ET
+241 269 275 28 re S
+BT /F1 8 Tf 247 284 Td () Tj ET
+516 269 190 28 re S
+BT /F1 8 Tf 522 284 Td () Tj ET
+706 269 100 28 re S
+BT /F1 8 Tf 712 284 Td () Tj ET
+BT /F1 11 Tf 36 242 Td (Hypothesis 5 Supporting evidence) Tj ET
+0.88 g 36 215 770 18 re f
+0 g
+0.45 G 0.6 w 36 215 770 18 re S
+36 215 105 18 re S
+BT /F1 8 Tf 42 220 Td (Repository) Tj ET
+141 215 100 18 re S
+BT /F1 8 Tf 147 220 Td (Source / updated) Tj ET
+241 215 275 18 re S
+BT /F1 8 Tf 247 220 Td (Title and supporting context) Tj ET
+516 215 190 18 re S
+BT /F1 8 Tf 522 220 Td (URL) Tj ET
+706 215 100 18 re S
+BT /F1 8 Tf 712 220 Td (Signal keys) Tj ET
+0 g
+0.45 G 0.6 w 36 87 770 128 re S
+36 87 105 128 re S
+BT /F1 8 Tf 42 202 Td (kubernetes/kubernetes) Tj ET
+141 87 100 128 re S
+BT /F1 8 Tf 147 202 Td (issue |) Tj ET
+BT /F1 8 Tf 147 192 Td (2026-02-28T17:07:06Z) Tj ET
+241 87 275 128 re S
+BT /F1 8 Tf 247 202 Td (Windows - eviction manager: no observation found for) Tj ET
+BT /F1 8 Tf 247 192 Td (eviction signal `containerfs.inodesFree` Supporting) Tj ET
+BT /F1 8 Tf 247 182 Td (context: Effective kubeletconfig ``` { "kubeletconfig": {) Tj ET
+BT /F1 8 Tf 247 172 Td ("enableServer": true, "podLogsDir": "/var/log/pods",) Tj ET
+BT /F1 8 Tf 247 162 Td ("syncFrequency": "1m0s", "fileCheckFrequency": "20s",) Tj ET
+BT /F1 8 Tf 247 152 Td ("httpCheckFrequency": "20s", "address": "0.0.0.0", "port":) Tj ET
+BT /F1 8 Tf 247 142 Td (10250, "rotateCertificates": true, "serverTLSBootstrap":) Tj ET
+BT /F1 8 Tf 247 132 Td (true, "authentication": { "x509": { "clientCAFile":) Tj ET
+BT /F1 8 Tf 247 122 Td ("C:\\\\k\\\\kubelet-ca.crt" }, "webhook": { "enabled": true,) Tj ET
+BT /F1 8 Tf 247 112 Td ("cacheTTL": "2m0s" }, "anonymous": { "enabled": false } },) Tj ET
+BT /F1 8 Tf 247 102 Td ("authorization": { "mode": "Webhook", "webhook": {) Tj ET
+BT /F1 8 Tf 247 92 Td ("cache...) Tj ET
+516 87 190 128 re S
+BT /F1 8 Tf 522 202 Td (https://github.com/kubernetes/kubernetes) Tj ET
+BT /F1 8 Tf 522 192 Td (/issues/130142) Tj ET
+706 87 100 128 re S
+BT /F1 8 Tf 712 202 Td (identity:authenticat) Tj ET
+BT /F1 8 Tf 712 192 Td (ion, identity:authen) Tj ET
+BT /F1 8 Tf 712 182 Td (tication@containerd,) Tj ET
+BT /F1 8 Tf 712 172 Td (identity:authenticat) Tj ET
+BT /F1 8 Tf 712 162 Td (ion@kubernetes, netw) Tj ET
+BT /F1 8 Tf 712 152 Td (orking:connectivity,) Tj ET
+BT /F1 8 Tf 712 142 Td (networking:connectiv) Tj ET
+BT /F1 8 Tf 712 132 Td (ity@containerd, netw) Tj ET
+BT /F1 8 Tf 712 122 Td (orking:connectivity@) Tj ET
+BT /F1 8 Tf 712 112 Td (kubernetes) Tj ET
+BT /F1 12 Tf 36 59 Td (Additional report details) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4839 >>
+stream
+0 G
+BT /F1 12 Tf 36 545 Td (Other report details) Tj ET
+39 521 m 39 525 43 525 43 521 c 43 517 39 517 39 521 c f
+BT /F1 9 Tf 50 522 Td (Scored issue export: /home/runner/work/windows-container-issue-tracker/windows-container-issue-tracker/scoring-output/scored-issues.json) Tj ET
+BT /F1 12 Tf 36 505 Td (Adaptive weekly hypotheses \(authoritative latest decisions\)) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (Observation week: 2026-W52 | first successful observation is frozen.) Tj ET
+39 465 m 39 469 43 469 43 465 c 43 461 39 461 39 465 c f
+BT /F1 9 Tf 50 466 Td (New weekly observation; each tested hypothesis accumulates fresh evidence over a 4-week trial.) Tj ET
+39 449 m 39 453 43 453 43 449 c 43 445 39 445 39 449 c f
+BT /F1 9 Tf 50 450 Td (Hypothesis 1 [runtime:compatibility@docker] Windows container runtime/host compatibility barriers on Docker) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (Decision: testing | area: runtime/compatibility | trial week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting) Tj ET
+BT /F1 9 Tf 50 422 Td (repositories: 0 | fresh this week: 0) Tj ET
+39 405 m 39 409 43 409 43 405 c 43 401 39 401 39 405 c f
+BT /F1 9 Tf 50 406 Td (Trial witnesses \(historical audit references only, up to 3 per slot; not current showcase\):) Tj ET
+39 389 m 39 393 43 393 43 389 c 43 385 39 385 39 389 c f
+BT /F1 9 Tf 50 390 Td (  None; no fresh repository support was recorded during this trial.) Tj ET
+39 373 m 39 377 43 377 43 373 c 43 369 39 369 39 373 c f
+BT /F1 9 Tf 50 374 Td (Hypothesis 2 [tooling:build@docker] Windows container build/tooling failures on Docker) Tj ET
+39 357 m 39 361 43 361 43 357 c 43 353 39 353 39 357 c f
+BT /F1 9 Tf 50 358 Td (Decision: testing | area: tooling/build | trial week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories:) Tj ET
+BT /F1 9 Tf 50 346 Td (0 | fresh this week: 0) Tj ET
+39 329 m 39 333 43 333 43 329 c 43 325 39 325 39 329 c f
+BT /F1 9 Tf 50 330 Td (Trial witnesses \(historical audit references only, up to 3 per slot; not current showcase\):) Tj ET
+39 313 m 39 317 43 317 43 313 c 43 309 39 309 39 313 c f
+BT /F1 9 Tf 50 314 Td (  None; no fresh repository support was recorded during this trial.) Tj ET
+39 297 m 39 301 43 301 43 297 c 43 293 39 293 39 297 c f
+BT /F1 9 Tf 50 298 Td (Hypothesis 3 [images:nano-api@ltsc2022] Windows container Nano Server API/testing limitations on Windows Server 2022/LTSC 2022) Tj ET
+39 281 m 39 285 43 285 43 281 c 43 277 39 277 39 281 c f
+BT /F1 9 Tf 50 282 Td (Decision: testing | area: images/Nano | trial week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0) Tj ET
+BT /F1 9 Tf 50 270 Td (| fresh this week: 0) Tj ET
+39 253 m 39 257 43 257 43 253 c 43 249 39 249 39 253 c f
+BT /F1 9 Tf 50 254 Td (Trial witnesses \(historical audit references only, up to 3 per slot; not current showcase\):) Tj ET
+39 237 m 39 241 43 241 43 237 c 43 233 39 233 39 237 c f
+BT /F1 9 Tf 50 238 Td (  None; no fresh repository support was recorded during this trial.) Tj ET
+39 221 m 39 225 43 225 43 221 c 43 217 39 217 39 221 c f
+BT /F1 9 Tf 50 222 Td (Hypothesis 4 [identity:authentication@docker] Windows container authentication barriers on Docker) Tj ET
+39 205 m 39 209 43 209 43 205 c 43 201 39 201 39 205 c f
+BT /F1 9 Tf 50 206 Td (Decision: testing | area: identity | trial week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0 |) Tj ET
+BT /F1 9 Tf 50 194 Td (fresh this week: 0) Tj ET
+39 177 m 39 181 43 181 43 177 c 43 173 39 173 39 177 c f
+BT /F1 9 Tf 50 178 Td (Trial witnesses \(historical audit references only, up to 3 per slot; not current showcase\):) Tj ET
+39 161 m 39 165 43 165 43 161 c 43 157 39 157 39 161 c f
+BT /F1 9 Tf 50 162 Td (  None; no fresh repository support was recorded during this trial.) Tj ET
+39 145 m 39 149 43 149 43 145 c 43 141 39 141 39 145 c f
+BT /F1 9 Tf 50 146 Td (Hypothesis 5 [networking:connectivity@kubernetes] Windows container network connectivity barriers on Kubernetes) Tj ET
+39 129 m 39 133 43 133 43 129 c 43 125 39 125 39 129 c f
+BT /F1 9 Tf 50 130 Td (Decision: testing | area: networking | trial week: 1/4 | started: 2026-W52 | trial supporting repositories: 0 | trial contradicting repositories: 0 |) Tj ET
+BT /F1 9 Tf 50 118 Td (fresh this week: 0) Tj ET
+39 101 m 39 105 43 105 43 101 c 43 97 39 97 39 101 c f
+BT /F1 9 Tf 50 102 Td (Trial witnesses \(historical audit references only, up to 3 per slot; not current showcase\):) Tj ET
+39 85 m 39 89 43 89 43 85 c 43 81 39 81 39 85 c f
+BT /F1 9 Tf 50 86 Td (  None; no fresh repository support was recorded during this trial.) Tj ET
+BT /F1 12 Tf 36 69 Td (Retired hypotheses) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 5232 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (  2026-W52 H5 [networking:connectivity@containerd] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial) Tj ET
+BT /F1 9 Tf 50 534 Td (started: 2026-W49 | eligible again: 2027-W07) Tj ET
+39 517 m 39 521 43 521 43 517 c 43 513 39 513 39 517 c f
+BT /F1 9 Tf 50 518 Td (  2026-W52 H4 [identity:authentication@containerd] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial) Tj ET
+BT /F1 9 Tf 50 506 Td (started: 2026-W49 | eligible again: 2027-W07) Tj ET
+39 489 m 39 493 43 493 43 489 c 43 485 39 485 39 489 c f
+BT /F1 9 Tf 50 490 Td (  2026-W52 H3 [images:nano-api@docker] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started: 2026-W49 |) Tj ET
+BT /F1 9 Tf 50 478 Td (eligible again: 2027-W07) Tj ET
+39 461 m 39 465 43 465 43 461 c 43 457 39 457 39 461 c f
+BT /F1 9 Tf 50 462 Td (  2026-W52 H2 [tooling:build@ltsc2019] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started: 2026-W49 |) Tj ET
+BT /F1 9 Tf 50 450 Td (eligible again: 2027-W07) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (  2026-W52 H1 [runtime:compatibility@process] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started:) Tj ET
+BT /F1 9 Tf 50 422 Td (2026-W49 | eligible again: 2027-W07) Tj ET
+39 405 m 39 409 43 409 43 405 c 43 401 39 401 39 405 c f
+BT /F1 9 Tf 50 406 Td (  2026-W49 H5 [identity:authentication] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started: 2026-W46) Tj ET
+BT /F1 9 Tf 50 394 Td (| eligible again: 2027-W04) Tj ET
+39 377 m 39 381 43 381 43 377 c 43 373 39 373 39 377 c f
+BT /F1 9 Tf 50 378 Td (  2026-W49 H4 [images:nano-api] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started: 2026-W46 |) Tj ET
+BT /F1 9 Tf 50 366 Td (eligible again: 2027-W04) Tj ET
+39 349 m 39 353 43 353 43 349 c 43 345 39 345 39 349 c f
+BT /F1 9 Tf 50 350 Td (  2026-W49 H3 [runtime:compatibility@containerd] outcome: inconclusive | supporting repositories: 2 | contradicting repositories: 0 | trial started:) Tj ET
+BT /F1 9 Tf 50 338 Td (2026-W46 | eligible again: 2027-W04) Tj ET
+39 321 m 39 325 43 325 43 321 c 43 317 39 317 39 321 c f
+BT /F1 9 Tf 50 322 Td (    kubernetes/kubernetes | pull_request | 2026-11-12T04:39:55Z) Tj ET
+39 305 m 39 309 43 309 43 305 c 43 301 39 301 39 305 c f
+BT /F1 9 Tf 50 306 Td (    https://github.com/kubernetes/kubernetes/pull/141698) Tj ET
+39 289 m 39 293 43 293 43 289 c 43 285 39 285 39 289 c f
+BT /F1 9 Tf 50 290 Td (    kubernetes/website | pull_request | 2026-11-24T02:33:21Z) Tj ET
+39 273 m 39 277 43 277 43 273 c 43 269 39 269 39 273 c f
+BT /F1 9 Tf 50 274 Td (    https://github.com/kubernetes/website/pull/57911) Tj ET
+39 257 m 39 261 43 261 43 257 c 43 253 39 253 39 257 c f
+BT /F1 9 Tf 50 258 Td (  2026-W49 H2 [networking:connectivity@docker] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started:) Tj ET
+BT /F1 9 Tf 50 246 Td (2026-W46 | eligible again: 2027-W04) Tj ET
+39 229 m 39 233 43 233 43 229 c 43 225 39 225 39 229 c f
+BT /F1 9 Tf 50 230 Td (  2026-W49 H1 [tooling:build] outcome: inconclusive | supporting repositories: 0 | contradicting repositories: 0 | trial started: 2026-W46 | eligible) Tj ET
+BT /F1 9 Tf 50 218 Td (again: 2027-W04) Tj ET
+39 201 m 39 205 43 205 43 201 c 43 197 39 197 39 201 c f
+BT /F1 9 Tf 50 202 Td (  2026-W46 H2 [runtime:compatibility] outcome: inconclusive | supporting repositories: 1 | contradicting repositories: 0 | trial started: 2026-W43 |) Tj ET
+BT /F1 9 Tf 50 190 Td (eligible again: 2027-W01) Tj ET
+39 173 m 39 177 43 177 43 173 c 43 169 39 169 39 173 c f
+BT /F1 9 Tf 50 174 Td (    kubernetes/kubernetes | pull_request | 2026-10-19T04:26:06Z) Tj ET
+39 157 m 39 161 43 161 43 157 c 43 153 39 153 39 157 c f
+BT /F1 9 Tf 50 158 Td (    https://github.com/kubernetes/kubernetes/pull/141698) Tj ET
+39 141 m 39 145 43 145 43 141 c 43 137 39 137 39 141 c f
+BT /F1 9 Tf 50 142 Td (  2026-W46 H1 [networking:connectivity] outcome: inconclusive | supporting repositories: 1 | contradicting repositories: 0 | trial started: 2026-W43) Tj ET
+BT /F1 9 Tf 50 130 Td (| eligible again: 2027-W01) Tj ET
+39 113 m 39 117 43 117 43 113 c 43 109 39 109 39 113 c f
+BT /F1 9 Tf 50 114 Td (    kubernetes/kubernetes | issue | 2026-10-21T20:37:12Z) Tj ET
+39 97 m 39 101 43 101 43 97 c 43 93 39 93 39 97 c f
+BT /F1 9 Tf 50 98 Td (    https://github.com/kubernetes/kubernetes/issues/141841) Tj ET
+BT /F1 12 Tf 36 81 Td (Researched areas \(current evidence, not validated scientific findings\)) Tj ET
+39 57 m 39 61 43 61 43 57 c 43 53 39 53 39 57 c f
+BT /F1 9 Tf 50 58 Td (Area totals describe research coverage only; trial outcomes require >=3 fresh eligible repositories for the SAME signal, accumulated over its trial.) Tj ET
+39 41 m 39 45 43 45 43 41 c 43 37 39 37 39 41 c f
+BT /F1 9 Tf 50 42 Td (  networking: 4 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 6737 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (    networking:connectivity: eligible supporting repositories=3; fresh=0; contradicting=2; lifecycle: cooldown until 2027-W01.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (    networking:connectivity@containerd: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W07.) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (    networking:connectivity@docker: eligible supporting repositories=2; fresh=0; contradicting=2; lifecycle: cooldown until 2027-W04.) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (    networking:connectivity@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (    networking:connectivity@kubernetes: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: testing in H5.) Tj ET
+39 465 m 39 469 43 469 43 465 c 43 461 39 461 39 465 c f
+BT /F1 9 Tf 50 466 Td (    networking:connectivity@ltsc2019: eligible supporting repositories=1; fresh=0; contradicting=1; lifecycle: candidate.) Tj ET
+39 449 m 39 453 43 453 43 449 c 43 445 39 445 39 449 c f
+BT /F1 9 Tf 50 450 Td (    networking:connectivity@ltsc2022: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (    networking:connectivity@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 417 m 39 421 43 421 43 417 c 43 413 39 413 39 417 c f
+BT /F1 9 Tf 50 418 Td (    networking:connectivity@process: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 401 m 39 405 43 405 43 401 c 43 397 39 397 39 401 c f
+BT /F1 9 Tf 50 402 Td (    networking:dns: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 385 m 39 389 43 389 43 385 c 43 381 39 381 39 385 c f
+BT /F1 9 Tf 50 386 Td (    networking:dns@containerd: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 369 m 39 373 43 373 43 369 c 43 365 39 365 39 369 c f
+BT /F1 9 Tf 50 370 Td (    networking:dns@docker: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 353 m 39 357 43 357 43 353 c 43 349 39 349 39 353 c f
+BT /F1 9 Tf 50 354 Td (    networking:dns@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 337 m 39 341 43 341 43 337 c 43 333 39 333 39 337 c f
+BT /F1 9 Tf 50 338 Td (    networking:dns@ltsc2019: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 321 m 39 325 43 325 43 321 c 43 317 39 317 39 321 c f
+BT /F1 9 Tf 50 322 Td (    networking:dns@ltsc2022: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 305 m 39 309 43 309 43 305 c 43 301 39 301 39 305 c f
+BT /F1 9 Tf 50 306 Td (    networking:dns@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 289 m 39 293 43 293 43 289 c 43 285 39 285 39 289 c f
+BT /F1 9 Tf 50 290 Td (  identity: 2 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 273 m 39 277 43 277 43 273 c 43 269 39 269 39 273 c f
+BT /F1 9 Tf 50 274 Td (    identity:authentication: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W04.) Tj ET
+39 257 m 39 261 43 261 43 257 c 43 253 39 253 39 257 c f
+BT /F1 9 Tf 50 258 Td (    identity:authentication@containerd: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W07.) Tj ET
+39 241 m 39 245 43 245 43 241 c 43 237 39 237 39 241 c f
+BT /F1 9 Tf 50 242 Td (    identity:authentication@docker: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: testing in H4.) Tj ET
+39 225 m 39 229 43 229 43 225 c 43 221 39 221 39 225 c f
+BT /F1 9 Tf 50 226 Td (    identity:authentication@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 209 m 39 213 43 213 43 209 c 43 205 39 205 39 209 c f
+BT /F1 9 Tf 50 210 Td (    identity:authentication@kubernetes: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 193 m 39 197 43 197 43 193 c 43 189 39 189 39 193 c f
+BT /F1 9 Tf 50 194 Td (    identity:authentication@ltsc2019: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 177 m 39 181 43 181 43 177 c 43 173 39 173 39 177 c f
+BT /F1 9 Tf 50 178 Td (    identity:authentication@ltsc2022: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 161 m 39 165 43 165 43 161 c 43 157 39 157 39 161 c f
+BT /F1 9 Tf 50 162 Td (    identity:authentication@ltsc2025: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 145 m 39 149 43 149 43 145 c 43 141 39 141 39 145 c f
+BT /F1 9 Tf 50 146 Td (    identity:authentication@process: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 129 m 39 133 43 133 43 129 c 43 125 39 125 39 129 c f
+BT /F1 9 Tf 50 130 Td (    identity:gmsa: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 113 m 39 117 43 117 43 113 c 43 109 39 109 39 113 c f
+BT /F1 9 Tf 50 114 Td (    identity:gmsa@containerd: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 97 m 39 101 43 101 43 97 c 43 93 39 93 39 97 c f
+BT /F1 9 Tf 50 98 Td (    identity:gmsa@docker: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 81 m 39 85 43 85 43 81 c 43 77 39 77 39 81 c f
+BT /F1 9 Tf 50 82 Td (    identity:gmsa@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 65 m 39 69 43 69 43 65 c 43 61 39 61 39 65 c f
+BT /F1 9 Tf 50 66 Td (    identity:gmsa@ltsc2022: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 49 m 39 53 43 53 43 49 c 43 45 39 45 39 49 c f
+BT /F1 9 Tf 50 50 Td (    identity:gmsa@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 6651 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (    identity:gmsa@process: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (  images/Nano: 2 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (    images:nano-api: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W04.) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (    images:nano-api@containerd: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (    images:nano-api@docker: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W07.) Tj ET
+39 465 m 39 469 43 469 43 465 c 43 461 39 461 39 465 c f
+BT /F1 9 Tf 50 466 Td (    images:nano-api@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 449 m 39 453 43 453 43 449 c 43 445 39 445 39 449 c f
+BT /F1 9 Tf 50 450 Td (    images:nano-api@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (    images:nano-api@ltsc2019: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 417 m 39 421 43 421 43 417 c 43 413 39 413 39 417 c f
+BT /F1 9 Tf 50 418 Td (    images:nano-api@ltsc2022: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: testing in H3.) Tj ET
+39 401 m 39 405 43 405 43 401 c 43 397 39 397 39 401 c f
+BT /F1 9 Tf 50 402 Td (    images:nano-api@ltsc2025: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 385 m 39 389 43 389 43 385 c 43 381 39 381 39 385 c f
+BT /F1 9 Tf 50 386 Td (    images:nano-api@process: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 369 m 39 373 43 373 43 369 c 43 365 39 365 39 369 c f
+BT /F1 9 Tf 50 370 Td (    images:size: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 353 m 39 357 43 357 43 353 c 43 349 39 349 39 353 c f
+BT /F1 9 Tf 50 354 Td (    images:size@containerd: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 337 m 39 341 43 341 43 337 c 43 333 39 333 39 337 c f
+BT /F1 9 Tf 50 338 Td (    images:size@docker: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 321 m 39 325 43 325 43 321 c 43 317 39 317 39 321 c f
+BT /F1 9 Tf 50 322 Td (    images:size@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 305 m 39 309 43 309 43 305 c 43 301 39 301 39 305 c f
+BT /F1 9 Tf 50 306 Td (    images:size@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 289 m 39 293 43 293 43 289 c 43 285 39 285 39 289 c f
+BT /F1 9 Tf 50 290 Td (    images:size@ltsc2019: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 273 m 39 277 43 277 43 273 c 43 269 39 269 39 273 c f
+BT /F1 9 Tf 50 274 Td (    images:size@ltsc2022: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 257 m 39 261 43 261 43 257 c 43 253 39 253 39 257 c f
+BT /F1 9 Tf 50 258 Td (    images:size@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 241 m 39 245 43 245 43 241 c 43 237 39 237 39 241 c f
+BT /F1 9 Tf 50 242 Td (    images:size@process: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 225 m 39 229 43 229 43 225 c 43 221 39 221 39 225 c f
+BT /F1 9 Tf 50 226 Td (  runtime/compatibility: 4 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 209 m 39 213 43 213 43 209 c 43 205 39 205 39 209 c f
+BT /F1 9 Tf 50 210 Td (    runtime:compatibility: eligible supporting repositories=4; fresh=0; contradicting=4; lifecycle: cooldown until 2027-W01.) Tj ET
+39 193 m 39 197 43 197 43 193 c 43 189 39 189 39 193 c f
+BT /F1 9 Tf 50 194 Td (    runtime:compatibility@containerd: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W04.) Tj ET
+39 177 m 39 181 43 181 43 177 c 43 173 39 173 39 177 c f
+BT /F1 9 Tf 50 178 Td (    runtime:compatibility@docker: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: testing in H1.) Tj ET
+39 161 m 39 165 43 165 43 161 c 43 157 39 157 39 161 c f
+BT /F1 9 Tf 50 162 Td (    runtime:compatibility@hyperv: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 145 m 39 149 43 149 43 145 c 43 141 39 141 39 145 c f
+BT /F1 9 Tf 50 146 Td (    runtime:compatibility@kubernetes: eligible supporting repositories=1; fresh=0; contradicting=1; lifecycle: candidate.) Tj ET
+39 129 m 39 133 43 133 43 129 c 43 125 39 125 39 129 c f
+BT /F1 9 Tf 50 130 Td (    runtime:compatibility@ltsc2019: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 113 m 39 117 43 117 43 113 c 43 109 39 109 39 113 c f
+BT /F1 9 Tf 50 114 Td (    runtime:compatibility@ltsc2022: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 97 m 39 101 43 101 43 97 c 43 93 39 93 39 97 c f
+BT /F1 9 Tf 50 98 Td (    runtime:compatibility@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 81 m 39 85 43 85 43 81 c 43 77 39 77 39 81 c f
+BT /F1 9 Tf 50 82 Td (    runtime:compatibility@process: eligible supporting repositories=3; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W07.) Tj ET
+39 65 m 39 69 43 69 43 65 c 43 61 39 61 39 65 c f
+BT /F1 9 Tf 50 66 Td (  tooling/build: 4 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 49 m 39 53 43 53 43 49 c 43 45 39 45 39 49 c f
+BT /F1 9 Tf 50 50 Td (    tooling:build: eligible supporting repositories=4; fresh=0; contradicting=1; lifecycle: cooldown until 2027-W04.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 6275 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (    tooling:build@containerd: eligible supporting repositories=2; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (    tooling:build@docker: eligible supporting repositories=2; fresh=0; contradicting=1; lifecycle: testing in H2.) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (    tooling:build@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (    tooling:build@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (    tooling:build@ltsc2019: eligible supporting repositories=3; fresh=0; contradicting=0; lifecycle: cooldown until 2027-W07.) Tj ET
+39 465 m 39 469 43 469 43 465 c 43 461 39 461 39 465 c f
+BT /F1 9 Tf 50 466 Td (    tooling:build@ltsc2022: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 449 m 39 453 43 453 43 449 c 43 445 39 445 39 449 c f
+BT /F1 9 Tf 50 450 Td (    tooling:build@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (    tooling:build@process: eligible supporting repositories=1; fresh=0; contradicting=0; lifecycle: candidate.) Tj ET
+39 417 m 39 421 43 421 43 417 c 43 413 39 413 39 417 c f
+BT /F1 9 Tf 50 418 Td (  licensing/cost: 0 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 401 m 39 405 43 405 43 401 c 43 397 39 397 39 401 c f
+BT /F1 9 Tf 50 402 Td (    licensing:cost: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 385 m 39 389 43 389 43 385 c 43 381 39 381 39 385 c f
+BT /F1 9 Tf 50 386 Td (    licensing:cost@docker: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 369 m 39 373 43 373 43 369 c 43 365 39 365 39 369 c f
+BT /F1 9 Tf 50 370 Td (    licensing:cost@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 353 m 39 357 43 357 43 353 c 43 349 39 349 39 353 c f
+BT /F1 9 Tf 50 354 Td (    licensing:cost@ltsc2022: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 337 m 39 341 43 341 43 337 c 43 333 39 333 39 337 c f
+BT /F1 9 Tf 50 338 Td (    licensing:cost@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 321 m 39 325 43 325 43 321 c 43 317 39 317 39 321 c f
+BT /F1 9 Tf 50 322 Td (    licensing:cost@process: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 305 m 39 309 43 309 43 305 c 43 301 39 301 39 305 c f
+BT /F1 9 Tf 50 306 Td (  community: 0 distinct eligible supporting repositories; 0 fresh. Area totals are not qualifications or validations.) Tj ET
+39 289 m 39 293 43 293 43 289 c 43 285 39 285 39 289 c f
+BT /F1 9 Tf 50 290 Td (    community:adoption: eligible supporting repositories=0; fresh=0; contradicting=1; lifecycle: no eligible support.) Tj ET
+39 273 m 39 277 43 277 43 273 c 43 269 39 269 39 273 c f
+BT /F1 9 Tf 50 274 Td (    community:adoption@docker: eligible supporting repositories=0; fresh=0; contradicting=1; lifecycle: no eligible support.) Tj ET
+39 257 m 39 261 43 261 43 257 c 43 253 39 253 39 257 c f
+BT /F1 9 Tf 50 258 Td (    community:adoption@hyperv: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 241 m 39 245 43 245 43 241 c 43 237 39 237 39 241 c f
+BT /F1 9 Tf 50 242 Td (    community:adoption@kubernetes: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 225 m 39 229 43 229 43 225 c 43 221 39 221 39 225 c f
+BT /F1 9 Tf 50 226 Td (    community:adoption@ltsc2019: eligible supporting repositories=0; fresh=0; contradicting=1; lifecycle: no eligible support.) Tj ET
+39 209 m 39 213 43 213 43 209 c 43 205 39 205 39 209 c f
+BT /F1 9 Tf 50 210 Td (    community:adoption@ltsc2022: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 193 m 39 197 43 197 43 193 c 43 189 39 189 39 193 c f
+BT /F1 9 Tf 50 194 Td (    community:adoption@ltsc2025: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+39 177 m 39 181 43 181 43 177 c 43 173 39 173 39 177 c f
+BT /F1 9 Tf 50 178 Td (    community:adoption@process: eligible supporting repositories=0; fresh=0; contradicting=0; lifecycle: no eligible support.) Tj ET
+BT /F1 12 Tf 36 161 Td (Adaptive method and limitations) Tj ET
+39 137 m 39 141 43 141 43 137 c 43 133 39 133 39 137 c f
+BT /F1 9 Tf 50 138 Td (Each hypothesis is tested for 4 weekly observations; only fresh eligible evidence) Tj ET
+39 121 m 39 125 43 125 43 121 c 43 117 39 117 39 121 c f
+BT /F1 9 Tf 50 122 Td (observed during the trial accumulates, by distinct repository, across those weeks.) Tj ET
+39 105 m 39 109 43 109 43 105 c 43 101 39 101 39 105 c f
+BT /F1 9 Tf 50 106 Td (Trial outcome: supported = >=3 supporting repositories and more supporting than) Tj ET
+39 89 m 39 93 43 93 43 89 c 43 85 39 85 39 89 c f
+BT /F1 9 Tf 50 90 Td (contradicting; contradicted = contradicting repositories present and >= supporting; otherwise inconclusive.) Tj ET
+39 73 m 39 77 43 77 43 73 c 43 69 39 69 39 73 c f
+BT /F1 9 Tf 50 74 Td (Finished trials retire, free their slot the same week and cannot be retested for 8 weeks.) Tj ET
+39 57 m 39 61 43 61 43 57 c 43 53 39 53 39 57 c f
+BT /F1 9 Tf 50 58 Td (Candidates rank by fresh supporting repositories, then untested before previously tested, then) Tj ET
+39 41 m 39 45 43 45 43 41 c 43 37 39 37 39 41 c f
+BT /F1 9 Tf 50 42 Td (all-time eligible supporting repositories, unique issue URLs \(not comments/PR boosts\), seed) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 5594 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (hypotheses before other signals, and signal id.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (Historical sources are discovery only: they nominate candidates but never count as trial evidence.) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (Overlapping hypotheses \(same base signal, or a seed and its aliases\) are never tested together.) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (Context signals \(signal@context\) refine a base signal with Windows version, isolation or) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (orchestrator terms found in the same paragraph or source title; they are narrower hypotheses.) Tj ET
+39 465 m 39 469 43 469 43 465 c 43 461 39 461 39 465 c f
+BT /F1 9 Tf 50 466 Td (This is deterministic evidence triage, not scientific proof, validation or causal inference.) Tj ET
+39 449 m 39 453 43 453 43 449 c 43 445 39 445 39 449 c f
+BT /F1 9 Tf 50 450 Td (Independent means distinct full repository names, NOT distinct owners or independent people.) Tj ET
+39 433 m 39 437 43 437 43 433 c 43 429 39 429 39 433 c f
+BT /F1 9 Tf 50 434 Td (Only API isPrivate=false sources count; Microsoft/AKS sources remain context only.) Tj ET
+39 417 m 39 421 43 421 43 417 c 43 413 39 413 39 417 c f
+BT /F1 9 Tf 50 418 Td (Excluded owners: aks, azure, azure-devops, azure-samples, azuread, dotnet, microsoft, microsoft-docker, microsoftdocs, microsoftgraph, powershell,) Tj ET
+BT /F1 9 Tf 50 406 Td (windows, windowsserverdocs; additional owners: HYPOTHESIS_EXCLUDED_OWNERS.) Tj ET
+39 389 m 39 393 43 393 43 389 c 43 385 39 385 39 389 c f
+BT /F1 9 Tf 50 390 Td (Current evidence window \(UTC\): \(2026-12-15T13:14:25.543908+00:00, 2026-12-21T23:30:07.150183+00:00].) Tj ET
+39 373 m 39 377 43 377 43 373 c 43 369 39 369 39 373 c f
+BT /F1 9 Tf 50 374 Td (Freshness uses source/comment updatedAt in the trailing 7 days, excluding the lower boundary.) Tj ET
+39 357 m 39 361 43 361 43 357 c 43 353 39 353 39 357 c f
+BT /F1 9 Tf 50 358 Td (For consecutive weekly observations, the window starts no earlier than the prior observed_at.) Tj ET
+39 341 m 39 345 43 345 43 341 c 43 337 39 337 39 341 c f
+BT /F1 9 Tf 50 342 Td (This prevents overlapping evidence reuse; missed weeks contribute no evidence for the gap.) Tj ET
+39 325 m 39 329 43 329 43 325 c 43 321 39 321 39 325 c f
+BT /F1 9 Tf 50 326 Td (ISO weeks freeze decisions, not source dates. Future dates never count.) Tj ET
+39 309 m 39 313 43 313 43 309 c 43 305 39 305 39 309 c f
+BT /F1 9 Tf 50 310 Td (Issue/PR updatedAt may reflect unrelated metadata, not a changed claim; comment dates are source-specific.) Tj ET
+39 293 m 39 297 43 297 43 293 c 43 289 39 289 39 293 c f
+BT /F1 9 Tf 50 294 Td (Only latest 100 comments and most recently updated linked PR are examined.) Tj ET
+39 277 m 39 281 43 281 43 277 c 43 273 39 273 39 277 c f
+BT /F1 9 Tf 50 278 Td (Taxonomy: area + explicit barrier intent; specific DNS/gMSA/Nano intents take precedence.) Tj ET
+39 261 m 39 265 43 265 43 261 c 43 257 39 257 39 261 c f
+BT /F1 9 Tf 50 262 Td (Negation/resolution/non-barriers are separate contrary/inconclusive evidence, never supporting votes.) Tj ET
+39 245 m 39 249 43 249 43 245 c 43 241 39 241 39 245 c f
+BT /F1 9 Tf 50 246 Td (Signal taxonomy: networking:dns = DNS resolution failures; networking:connectivity = network connectivity barriers; identity:gmsa = gMSA) Tj ET
+BT /F1 9 Tf 50 234 Td (authentication barriers; identity:authentication = authentication barriers; images:nano-api = Nano Server API/testing limitations;) Tj ET
+BT /F1 9 Tf 50 222 Td (runtime:compatibility = runtime/host compatibility barriers; images:size = image size/distribution barriers; tooling:build = build/tooling failures;) Tj ET
+BT /F1 9 Tf 50 210 Td (licensing:cost = licensing/cost barriers; community:adoption = community/adoption barriers) Tj ET
+39 193 m 39 197 43 197 43 193 c 43 189 39 189 39 193 c f
+BT /F1 9 Tf 50 194 Td (Context qualifiers: @ltsc2019 = on Windows Server 2019/LTSC 2019; @ltsc2022 = on Windows Server 2022/LTSC 2022; @ltsc2025 = on Windows Server) Tj ET
+BT /F1 9 Tf 50 182 Td (2025/LTSC 2025; @hyperv = involving Hyper-V; @process = with process isolation; @kubernetes = on Kubernetes; @containerd = on containerd; @docker =) Tj ET
+BT /F1 9 Tf 50 170 Td (on Docker) Tj ET
+BT /F1 12 Tf 36 153 Td (Current supporting source showcase \(separate from frozen historical decision references\)) Tj ET
+39 129 m 39 133 43 133 43 129 c 43 125 39 125 39 129 c f
+BT /F1 9 Tf 50 130 Td (Supporting sources shown: 5 of 44 eligible unique URLs \(maximum 5 globally\).) Tj ET
+39 113 m 39 117 43 117 43 113 c 43 109 39 109 39 113 c f
+BT /F1 9 Tf 50 114 Td (Selection uses exclusively verified public, non-Microsoft/non-excluded-owner sources.) Tj ET
+39 97 m 39 101 43 101 43 97 c 43 93 39 93 39 97 c f
+BT /F1 9 Tf 50 98 Td (Source rank: current hypothesis key first; urgency label; recent discussion; updatedAt; URL.) Tj ET
+39 81 m 39 85 43 85 43 81 c 43 77 39 77 39 81 c f
+BT /F1 9 Tf 50 82 Td (Urgency \(case-insensitive exact labels\): p0/critical/blocker > p1/high/urgent >) Tj ET
+39 65 m 39 69 43 69 43 65 c 43 61 39 61 39 65 c f
+BT /F1 9 Tf 50 66 Td (p2/medium > p3/low > p4/lowest > unknown; optional 'priority:'/'priority/') Tj ET
+39 49 m 39 53 43 53 43 49 c 43 45 39 45 39 49 c f
+BT /F1 9 Tf 50 50 Td (or 'severity:'/'severity/' prefixes. No urgency inferred from prose or issue score.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 5023 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (Diversity first: best ranked source per distinct repository, then ranked fills to five.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (Discussion = unique comments created in \(now - 7 days, now], among latest 100 fetched;) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (edits and future-created comments do not add activity. No author diversity is inferred.) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (Comment urgency/activity use their parent issue/PR; source repository is always its own.) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (Other evidence - contradicting: 57 candidate signals across 26 unique source URLs \(all researched sources, including excluded context; not supporting) Tj ET
+BT /F1 9 Tf 50 470 Td (votes\).) Tj ET
+39 453 m 39 457 43 457 43 453 c 43 449 39 449 39 453 c f
+BT /F1 9 Tf 50 454 Td (Other evidence - inconclusive: 2861 candidate signals across 358 unique source URLs \(all researched sources, including excluded context; not) Tj ET
+BT /F1 9 Tf 50 442 Td (supporting votes\).) Tj ET
+BT /F1 12 Tf 36 425 Td (Original seed hypotheses \(historical reference only\)) Tj ET
+39 401 m 39 405 43 405 43 401 c 43 397 39 397 39 401 c f
+BT /F1 9 Tf 50 402 Td (Seed 1: The community does not want to use Windows containers as the development platform because it is not free and lacks open source community) Tj ET
+BT /F1 9 Tf 50 390 Td (popularity.) Tj ET
+39 373 m 39 377 43 377 43 373 c 43 369 39 369 39 373 c f
+BT /F1 9 Tf 50 374 Td (Seed 2: The Windows containers community has not grown in the past few years because gaps in the Nano Server container image limit what developers) Tj ET
+BT /F1 9 Tf 50 362 Td (can test on top of it.) Tj ET
+BT /F1 12 Tf 36 345 Td (Method and limitations) Tj ET
+39 321 m 39 325 43 325 43 321 c 43 317 39 317 39 321 c f
+BT /F1 9 Tf 50 322 Td (Fresh issue title/body/state/updatedAt/URL, first 100 labels and latest 100 comments; all pages of) Tj ET
+39 305 m 39 309 43 309 43 305 c 43 301 39 301 39 305 c f
+BT /F1 9 Tf 50 306 Td (cross-referenced and connected timeline events are inspected for actual PR nodes.) Tj ET
+39 289 m 39 293 43 293 43 289 c 43 285 39 285 39 289 c f
+BT /F1 9 Tf 50 290 Td (Only the most recently updated linked PR is examined \(ties: node id\), including) Tj ET
+39 273 m 39 277 43 277 43 273 c 43 269 39 269 39 273 c f
+BT /F1 9 Tf 50 274 Td (its current title/body/state/mergedAt and latest 100 comments. References are not endorsements.) Tj ET
+39 257 m 39 261 43 261 43 257 c 43 253 39 253 39 257 c f
+BT /F1 9 Tf 50 258 Td (Requests are serial via the shared rate-aware GitHub client. No external LLM or) Tj ET
+39 241 m 39 245 43 245 43 241 c 43 237 39 237 39 241 c f
+BT /F1 9 Tf 50 242 Td (arbitrary URLs from issue text are fetched. API/missing-data errors abort the report.) Tj ET
+39 225 m 39 229 43 229 43 225 c 43 221 39 221 39 225 c f
+BT /F1 9 Tf 50 226 Td (Deterministic paragraph-level keyword rules produce supporting, contradicting and) Tj ET
+39 209 m 39 213 43 213 43 209 c 43 205 39 205 39 209 c f
+BT /F1 9 Tf 50 210 Td (inconclusive candidate signals, not automated semantic truth or hypothesis proof.) Tj ET
+39 193 m 39 197 43 197 43 193 c 43 189 39 189 39 193 c f
+BT /F1 9 Tf 50 194 Td (Original seed 1 lexical support requires Windows containers, cost, community, development and) Tj ET
+39 177 m 39 181 43 181 43 177 c 43 173 39 173 39 177 c f
+BT /F1 9 Tf 50 178 Td (barrier terms together without detected negation, except affirmative 'not free') Tj ET
+39 161 m 39 165 43 165 43 161 c 43 157 39 157 39 161 c f
+BT /F1 9 Tf 50 162 Td (cost wording. Other negation, including 'not a barrier' or 'do not avoid', remains) Tj ET
+39 145 m 39 149 43 149 43 145 c 43 141 39 141 39 145 c f
+BT /F1 9 Tf 50 146 Td (disqualifying for seed 1 support. Original seed 2 lexical support requires) Tj ET
+39 129 m 39 133 43 133 43 129 c 43 125 39 125 39 129 c f
+BT /F1 9 Tf 50 130 Td (Nano Server gap/testing terms without detected negation. Explicit non-barrier/use) Tj ET
+39 113 m 39 117 43 117 43 113 c 43 109 39 109 39 113 c f
+BT /F1 9 Tf 50 114 Td (or resolved-gap phrases can be contradicting candidates; other matches are inconclusive.) Tj ET
+39 97 m 39 101 43 101 43 97 c 43 93 39 93 39 97 c f
+BT /F1 9 Tf 50 98 Td (Rules can miss paraphrases, sarcasm, code, quotations, historical context and negation;) Tj ET
+39 81 m 39 85 43 85 43 81 c 43 77 39 77 39 81 c f
+BT /F1 9 Tf 50 82 Td (unrelated Windows needs and topic mentions are not definitive support.) Tj ET
+39 65 m 39 69 43 69 43 65 c 43 61 39 61 39 65 c f
+BT /F1 9 Tf 50 66 Td (Triage retains paragraph context up to 1800 characters; showcase aggregates supporting) Tj ET
+39 49 m 39 53 43 53 43 49 c 43 45 39 45 39 49 c f
+BT /F1 9 Tf 50 50 Td (signal keys/excerpts by source URL into at most 500 characters, with truncation marked.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 1241 >>
+stream
+0 G
+39 545 m 39 549 43 549 43 545 c 43 541 39 541 39 545 c f
+BT /F1 9 Tf 50 546 Td (Source dates are last-updated timestamps, not necessarily when a claim was made.) Tj ET
+39 529 m 39 533 43 533 43 529 c 43 525 39 525 39 529 c f
+BT /F1 9 Tf 50 530 Td (Comments older than the latest 100 and non-selected PR contents are outside scope.) Tj ET
+39 513 m 39 517 43 517 43 513 c 43 509 39 509 39 513 c f
+BT /F1 9 Tf 50 514 Td (A scored issue sample cannot establish prevalence, causality, community growth,) Tj ET
+39 497 m 39 501 43 501 43 497 c 43 493 39 493 39 497 c f
+BT /F1 9 Tf 50 498 Td (or represent nonadopters. Activity, scores, open/closed/merged states do not) Tj ET
+39 481 m 39 485 43 485 43 481 c 43 477 39 477 39 481 c f
+BT /F1 9 Tf 50 482 Td (establish popularity or growth. This report does not determine licensing/free-use truth.) Tj ET
+BT /F1 12 Tf 36 465 Td (Research limitations) Tj ET
+39 441 m 39 445 43 445 43 441 c 43 437 39 437 39 441 c f
+BT /F1 9 Tf 50 442 Td (Do not interpret candidate counts as prevalence or validation. Review full sources) Tj ET
+39 425 m 39 429 43 429 43 425 c 43 421 39 421 39 425 c f
+BT /F1 9 Tf 50 426 Td (and obtain representative adopter/nonadopter research and longitudinal growth data.) Tj ET
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000183 00000 n 
+0000000253 00000 n 
+0000000379 00000 n 
+0000005243 00000 n 
+0000005369 00000 n 
+0000011172 00000 n 
+0000011298 00000 n 
+0000016189 00000 n 
+0000016317 00000 n 
+0000021602 00000 n 
+0000021730 00000 n 
+0000028520 00000 n 
+0000028648 00000 n 
+0000035352 00000 n 
+0000035480 00000 n 
+0000041808 00000 n 
+0000041936 00000 n 
+0000047583 00000 n 
+0000047711 00000 n 
+0000052787 00000 n 
+0000052915 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+54209
+%%EOF
